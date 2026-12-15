@@ -31,7 +31,7 @@
     "uptime": "63.61%",
     "uptimeDay": "100.00%",
     "uptimeWeek": "100.00%",
-    "uptimeMonth": "91.43%",
+    "uptimeMonth": "91.57%",
     "uptimeYear": "40.13%",
     "time": 315,
     "timeDay": 0,
@@ -295,7 +295,7 @@
     "uptimeDay": "100.00%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
-    "uptimeYear": "14.81%",
+    "uptimeYear": "14.82%",
     "time": 1746,
     "timeDay": 1103,
     "timeWeek": 1478,
@@ -625,10 +625,10 @@
     "slug": "ngn",
     "status": "down",
     "uptime": "99.98%",
-    "uptimeDay": "99.95%",
-    "uptimeWeek": "99.99%",
-    "uptimeMonth": "100.00%",
-    "uptimeYear": "99.99%",
+    "uptimeDay": "95.77%",
+    "uptimeWeek": "99.40%",
+    "uptimeMonth": "99.86%",
+    "uptimeYear": "99.98%",
     "time": 579,
     "timeDay": 424,
     "timeWeek": 616,
@@ -637,7 +637,7 @@
     "dailyMinutesDown": {
       "2026-02-08": 31,
       "2026-03-10": 28,
-      "2026-12-15": 1
+      "2026-12-15": 61
     }
   },
   {
